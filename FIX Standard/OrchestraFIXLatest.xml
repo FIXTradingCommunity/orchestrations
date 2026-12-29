@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<fixr:repository xmlns:fixr="http://fixprotocol.io/2020/orchestra/repository" xmlns:fixml="http://fixprotocol.io/2022/orchestra/appinfo/fixml" name="FIX.Latest" version="FIX.Latest_EP314">
+<fixr:repository xmlns:fixr="http://fixprotocol.io/2020/orchestra/repository" xmlns:fixml="http://fixprotocol.io/2022/orchestra/appinfo/fixml" name="FIX.Latest" version="FIX.Latest_EP315">
   <fixr:metadata xmlns:dcterms="http://purl.org/dc/terms/">
     <dcterms:creator>[FIX Trading Community](https://fixtrading.org/who-we-are/)</dcterms:creator>
-    <dcterms:description>FIX Latest as of [Extension Pack 314](https://fixtrading.org/packages/ep314/)</dcterms:description>
+    <dcterms:description>FIX Latest as of [Extension Pack 315](https://fixtrading.org/packages/ep315/)</dcterms:description>
     <dcterms:publisher>[FIX Protocol Ltd.](https://fixtrading.org/contact-us/)</dcterms:publisher>
     <dcterms:title>OrchestraFIXLatest</dcterms:title>
     <dcterms:rights>Copyright (c) FIX Protocol Ltd. All Rights Reserved.</dcterms:rights>
     <dcterms:format>application/xml</dcterms:format>
     <dcterms:conformsTo>[Orchestra v1.0](https://fixtrading.org/standards/orchestra/)</dcterms:conformsTo>
-    <dcterms:created>2026-11-13</dcterms:created>
+    <dcterms:created>2026-11-19</dcterms:created>
     <dcterms:source>Orchid</dcterms:source>
   </fixr:metadata>
   <fixr:categories>
@@ -1260,56 +1260,56 @@
       </fixr:annotation>
     </fixr:codeSet>
     <fixr:codeSet id="35" name="MsgTypeCodeSet" type="String" added="FIX.2.7">
-      <fixr:code id="35001" name="Heartbeat" value="0" sort="1" added="FIX.2.7">
+      <fixr:code id="35001" name="Heartbeat" value="0" sort="0" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Heartbeat</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Heartbeat monitors the status of the communication link and identifies when the last of a string of messages was not received.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35002" name="TestRequest" value="1" sort="2" added="FIX.2.7">
+      <fixr:code id="35002" name="TestRequest" value="1" sort="1" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TestRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The test request message forces a heartbeat from the opposing application. The test request message checks sequence numbers or verifies communication line status. The opposite application responds to the Test Request with a Heartbeat containing the TestReqID.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35003" name="ResendRequest" value="2" sort="3" added="FIX.2.7">
+      <fixr:code id="35003" name="ResendRequest" value="2" sort="2" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ResendRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The resend request is sent by the receiving application to initiate the retransmission of messages. This function is utilized if a sequence number gap is detected, if the receiving application lost a message, or as a function of the initialization process.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35004" name="Reject" value="3" sort="4" added="FIX.2.7">
+      <fixr:code id="35004" name="Reject" value="3" sort="3" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Reject</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The reject message should be issued when a message is received but cannot be properly processed due to a session-level rule violation. An example of when a reject may be appropriate would be the receipt of a message with invalid basic data which successfully passes de-encryption, CheckSum and BodyLength checks.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35005" name="SequenceReset" value="4" sort="5" added="FIX.2.7">
+      <fixr:code id="35005" name="SequenceReset" value="4" sort="4" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SequenceReset</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The sequence reset message is used by the sending application to reset the incoming sequence number on the opposing side.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35006" name="Logout" value="5" sort="6" added="FIX.2.7">
+      <fixr:code id="35006" name="Logout" value="5" sort="5" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Logout</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The logout message initiates or confirms the termination of a FIX session. Disconnection without the exchange of logout messages should be interpreted as an abnormal condition.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35007" name="IOI" value="6" sort="7" added="FIX.2.7">
+      <fixr:code id="35007" name="IOI" value="6" sort="6" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">IOI</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Indication of interest messages are used to market merchandise which the broker is buying or selling in either a proprietary or agency capacity. The indications can be time bound with a specific expiration value. Indications are distributed with the understanding that other firms may react to the message first and that the merchandise may no longer be available due to prior trade.</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Indication messages can be transmitted in various transaction types; NEW, CANCEL, and REPLACE. All message types other than NEW modify the state of the message identified in IOIRefID.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35008" name="Advertisement" value="7" sort="8" added="FIX.2.7">
+      <fixr:code id="35008" name="Advertisement" value="7" sort="7" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Advertisement</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Advertisement messages are used to announce completed transactions. The advertisement message can be transmitted in various transaction types; NEW, CANCEL and REPLACE. All message types other than NEW modify the state of a previously transmitted advertisement identified in AdvRefID.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35009" name="ExecutionReport" value="8" sort="9" added="FIX.2.7">
+      <fixr:code id="35009" name="ExecutionReport" value="8" sort="8" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ExecutionReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The execution report message is used to:</fixr:documentation>
@@ -1322,148 +1322,148 @@
           <fixr:documentation purpose="ELABORATION">7. report post-trade fees calculations associated with a trade</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35010" name="OrderCancelReject" value="9" sort="10" added="FIX.2.7">
+      <fixr:code id="35010" name="OrderCancelReject" value="9" sort="9" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">OrderCancelReject</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The order cancel reject message is issued by the broker upon receipt of a cancel request or cancel/replace request message which cannot be honored.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35011" name="Logon" value="A" sort="11" added="FIX.2.7">
+      <fixr:code id="35011" name="Logon" value="A" sort="10" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Logon</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The logon message authenticates a user establishing a connection to a remote system. The logon message must be the first message sent by the application requesting to initiate a FIX session.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35012" name="News" value="B" sort="12" added="FIX.2.7">
+      <fixr:code id="35012" name="News" value="B" sort="11" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">News</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The news message is a general free format message between the broker and institution. The message contains flags to identify the news item's urgency and to allow sorting by subject company (symbol). The News message can be originated at either the broker or institution side, or exchanges and other marketplace venues.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35013" name="Email" value="C" sort="13" added="FIX.2.7">
+      <fixr:code id="35013" name="Email" value="C" sort="12" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Email</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The email message is similar to the format and purpose of the News message, however, it is intended for private use between two parties.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35014" name="NewOrderSingle" value="D" sort="14" added="FIX.2.7">
+      <fixr:code id="35014" name="NewOrderSingle" value="D" sort="13" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">NewOrderSingle</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The new order message type is used by institutions wishing to electronically submit securities and forex orders to a broker for execution.</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The New Order message type may also be used by institutions or retail intermediaries wishing to electronically submit Collective Investment Vehicle (CIV) orders to a broker or fund manager for execution.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35015" name="NewOrderList" value="E" sort="15" added="FIX.2.7">
+      <fixr:code id="35015" name="NewOrderList" value="E" sort="14" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">NewOrderList</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The NewOrderList Message can be used in one of two ways depending on which market conventions are being followed.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35016" name="OrderCancelRequest" value="F" sort="16" added="FIX.2.7">
+      <fixr:code id="35016" name="OrderCancelRequest" value="F" sort="15" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">OrderCancelRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The order cancel request message requests the cancellation of all of the remaining quantity of an existing order. Note that the Order Cancel/Replace Request should be used to partially cancel (reduce) an order).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35017" name="OrderCancelReplaceRequest" value="G" sort="17" added="FIX.2.7">
+      <fixr:code id="35017" name="OrderCancelReplaceRequest" value="G" sort="16" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">OrderCancelReplaceRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The order cancel/replace request is used to change the parameters of an existing order.</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Do not use this message to cancel the remaining quantity of an outstanding order, use the Order Cancel Request message for this purpose.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35018" name="OrderStatusRequest" value="H" sort="18" added="FIX.2.7">
+      <fixr:code id="35018" name="OrderStatusRequest" value="H" sort="17" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">OrderStatusRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The order status request message is used by the institution to generate an order status message back from the broker.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35019" name="AllocationInstruction" value="J" sort="19" added="FIX.2.7">
+      <fixr:code id="35019" name="AllocationInstruction" value="J" sort="18" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AllocationInstruction</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The AllocationInstruction(35=J) message provides the ability to specify how an order or set of orders should be subdivided amongst one or more accounts.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35020" name="ListCancelRequest" value="K" sort="20" added="FIX.2.7">
+      <fixr:code id="35020" name="ListCancelRequest" value="K" sort="19" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ListCancelRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The List Cancel Request message type is used by institutions wishing to cancel previously submitted lists either before or during execution.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35021" name="ListExecute" value="L" sort="21" added="FIX.2.7">
+      <fixr:code id="35021" name="ListExecute" value="L" sort="20" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ListExecute</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The List Execute message type is used by institutions to instruct the broker to begin execution of a previously submitted list. This message may or may not be used, as it may be mirroring a phone conversation.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35022" name="ListStatusRequest" value="M" sort="22" added="FIX.2.7">
+      <fixr:code id="35022" name="ListStatusRequest" value="M" sort="21" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ListStatusRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The list status request message type is used by institutions to instruct the broker to generate status messages for a list.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35023" name="ListStatus" value="N" sort="23" added="FIX.2.7">
+      <fixr:code id="35023" name="ListStatus" value="N" sort="22" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ListStatus</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The list status message is issued as the response to a List Status Request message sent in an unsolicited fashion by the sell-side. It indicates the current state of the orders within the list as they exist at the broker's site. This message may also be used to respond to the List Cancel Request.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35024" name="AllocationInstructionAck" value="P" sort="24" added="FIX.2.7">
+      <fixr:code id="35024" name="AllocationInstructionAck" value="P" sort="23" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AllocationInstructionAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">In versions of FIX prior to version 4.4, this message was known as the Allocation ACK message.</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Allocation Instruction Ack message is used to acknowledge the receipt of and provide status for an Allocation Instruction message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35025" name="DontKnowTrade" value="Q" sort="25" added="FIX.2.7">
+      <fixr:code id="35025" name="DontKnowTrade" value="Q" sort="24" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">DontKnowTrade</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Don’t Know Trade (DK) message notifies a trading partner that an electronically received execution has been rejected. This message can be thought of as an execution reject message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35026" name="QuoteRequest" value="R" sort="26" added="FIX.2.7">
+      <fixr:code id="35026" name="QuoteRequest" value="R" sort="25" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">QuoteRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">In some markets it is the practice to request quotes from brokers prior to placement of an order. The quote request message is used for this purpose. This message is commonly referred to as an Request For Quote (RFQ)</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35027" name="Quote" value="S" sort="27" added="FIX.2.7">
+      <fixr:code id="35027" name="Quote" value="S" sort="26" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Quote</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Quote message is used as the response to a Quote Request or a Quote Response message in both indicative, tradeable, and restricted tradeable quoting markets.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35028" name="SettlementInstructions" value="T" sort="28" added="FIX.2.7">
+      <fixr:code id="35028" name="SettlementInstructions" value="T" sort="27" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SettlementInstructions</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Settlement Instructions message provides the broker’s, the institution’s, or the intermediary’s instructions for trade settlement. This message has been designed so that it can be sent from the broker to the institution, from the institution to the broker, or from either to an independent "standing instructions" database or matching system or, for CIV, from an intermediary to a fund manager.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35029" name="MarketDataRequest" value="V" sort="29" added="FIX.2.7">
+      <fixr:code id="35029" name="MarketDataRequest" value="V" sort="28" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDataRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Some systems allow the transmission of real-time quote, order, trade, trade volume, open interest, and/or other price information on a subscription basis. A MarketDataRequest(35=V) is a general request for market data on specific securities or forex quotes. The values in the fields provided within the request will serve as further filter criteria for the result set.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35030" name="MarketDataSnapshotFullRefresh" value="W" sort="30" added="FIX.2.7">
+      <fixr:code id="35030" name="MarketDataSnapshotFullRefresh" value="W" sort="29" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDataSnapshotFullRefresh</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Market Data messages are used as the response to a Market Data Request message. In all cases, one Market Data message refers only to one Market Data Request. It can be used to transmit a 2-sided book of orders or list of quotes, a list of trades, index values, opening, closing, settlement, high, low, or VWAP prices, the trade volume or open interest for a security, or any combination of these.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35031" name="MarketDataIncrementalRefresh" value="X" sort="31" added="FIX.2.7">
+      <fixr:code id="35031" name="MarketDataIncrementalRefresh" value="X" sort="30" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDataIncrementalRefresh</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Market Data message for incremental updates may contain any combination of new, changed, or deleted Market Data Entries, for any combination of instruments, with any combination of trades, imbalances, quotes, index values, open, close, settlement, high, low, and VWAP prices, trade volume and open interest so long as the maximum FIX message size is not exceeded. All of these types of Market Data Entries can be changed and deleted.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35032" name="MarketDataRequestReject" value="Y" sort="32" added="FIX.2.7">
+      <fixr:code id="35032" name="MarketDataRequestReject" value="Y" sort="31" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDataRequestReject</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Market Data Request Reject is used when the broker cannot honor the Market Data Request, due to business or technical reasons. Brokers may choose to limit various parameters, such as the size of requests, whether just the top of book or the entire book may be displayed, and whether Full or Incremental updates must be used.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35033" name="QuoteCancel" value="Z" sort="33" added="FIX.2.7">
+      <fixr:code id="35033" name="QuoteCancel" value="Z" sort="32" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">QuoteCancel</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Quote Cancel message is used by an originator of quotes to cancel quotes.</fixr:documentation>
@@ -1474,7 +1474,7 @@
           <fixr:documentation purpose="ELABORATION">• All quotes for an underlying</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35034" name="QuoteStatusRequest" value="a" sort="34" added="FIX.2.7">
+      <fixr:code id="35034" name="QuoteStatusRequest" value="a" sort="33" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">QuoteStatusRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The quote status request message is used for the following purposes in markets that employ tradeable or restricted tradeable quotes:</fixr:documentation>
@@ -1482,13 +1482,13 @@
           <fixr:documentation purpose="ELABORATION">• To subscribe and unsubscribe for Quote Status Report messages for one or more securities.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35035" name="MassQuoteAck" value="b" sort="35" added="FIX.2.7">
+      <fixr:code id="35035" name="MassQuoteAck" value="b" sort="34" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MassQuoteAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Mass Quote Acknowledgement is used as the application level response to a Mass Quote message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35036" name="SecurityDefinitionRequest" value="c" sort="36" added="FIX.2.7">
+      <fixr:code id="35036" name="SecurityDefinitionRequest" value="c" sort="35" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityDefinitionRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The SecurityDefinitionRequest(35=c) message is used for the following:</fixr:documentation>
@@ -1497,7 +1497,7 @@
           <fixr:documentation purpose="ELABORATION">3. Request all securities, independent of market segment.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35037" name="SecurityDefinition" value="d" sort="37" added="FIX.2.7">
+      <fixr:code id="35037" name="SecurityDefinition" value="d" sort="36" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityDefinition</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The SecurityDefinition(35=d) message is used for the following:</fixr:documentation>
@@ -1509,43 +1509,43 @@
           <fixr:documentation purpose="ELABORATION">6. Convey the security's trading rules that differ from default rules for the market segment.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35038" name="SecurityStatusRequest" value="e" sort="38" added="FIX.2.7">
+      <fixr:code id="35038" name="SecurityStatusRequest" value="e" sort="37" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityStatusRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Security Status Request message provides for the ability to request the status of a security. One or more Security Status messages are returned as a result of a Security Status Request message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35039" name="SecurityStatus" value="f" sort="39" added="FIX.2.7">
+      <fixr:code id="35039" name="SecurityStatus" value="f" sort="38" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityStatus</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Security Status message provides for the ability to report changes in status to a security. The Security Status message contains fields to indicate trading status, corporate actions, financial status of the company. The Security Status message is used by one trading entity (for instance an exchange) to report changes in the state of a security.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35040" name="TradingSessionStatusRequest" value="g" sort="40" added="FIX.2.7">
+      <fixr:code id="35040" name="TradingSessionStatusRequest" value="g" sort="39" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradingSessionStatusRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Trading Session Status Request is used to request information on the status of a market. With the move to multiple sessions occurring for a given trading party (morning and evening sessions for instance) there is a need to be able to provide information on what product is trading on what market.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35041" name="TradingSessionStatus" value="h" sort="41" added="FIX.2.7">
+      <fixr:code id="35041" name="TradingSessionStatus" value="h" sort="40" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradingSessionStatus</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Trading Session Status provides information on the status of a market. For markets multiple trading sessions on multiple-markets occurring (morning and evening sessions for instance), this message is able to provide information on what products are trading on what market during what trading session.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35042" name="MassQuote" value="i" sort="42" added="FIX.2.7">
+      <fixr:code id="35042" name="MassQuote" value="i" sort="41" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MassQuote</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Mass Quote message can contain quotes for multiple securities to support applications that allow for the mass quoting of an option series. Two levels of repeating groups have been provided to minimize the amount of data required to submit a set of quotes for a class of options (e.g. all option series for IBM).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35043" name="BusinessMessageReject" value="j" sort="43" added="FIX.2.7">
+      <fixr:code id="35043" name="BusinessMessageReject" value="j" sort="42" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">BusinessMessageReject</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Business Message Reject message can reject an application-level message which fulfills session-level rules and cannot be rejected via any other means. Note if the message fails a session-level rule (e.g. body length is incorrect), a session-level Reject message should be issued.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35044" name="BidRequest" value="k" sort="44" added="FIX.2.7">
+      <fixr:code id="35044" name="BidRequest" value="k" sort="43" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">BidRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The BidRequest Message can be used in one of two ways depending on which market conventions are being followed.</fixr:documentation>
@@ -1553,7 +1553,7 @@
           <fixr:documentation purpose="ELABORATION">In the "Disclosed" convention (e.g. Japanese model) the BidRequest message can be used to request bids based on the ListOrderDetail messages sent in advance of BidRequest message. In the "Disclosed" convention the list repeating group is used to define which ListOrderDetail messages a bid is being sort for and the directions of the required bids.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35045" name="BidResponse" value="l" sort="45" added="FIX.2.7">
+      <fixr:code id="35045" name="BidResponse" value="l" sort="44" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">BidResponse</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Bid Response message can be used in one of two ways depending on which market conventions are being followed.</fixr:documentation>
@@ -1561,108 +1561,108 @@
           <fixr:documentation purpose="ELABORATION">In the "Disclosed" convention the Bid Response message can be used to supply bids based on the List Order Detail messages sent in advance of the corresponding Bid Request message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35046" name="ListStrikePrice" value="m" sort="46" added="FIX.2.7">
+      <fixr:code id="35046" name="ListStrikePrice" value="m" sort="45" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ListStrikePrice</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The strike price message is used to exchange strike price information for principal trades. It can also be used to exchange reference prices for agency trades.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35047" name="XMLnonFIX" value="n" sort="47" added="FIX.2.7">
+      <fixr:code id="35047" name="XMLnonFIX" value="n" sort="46" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">XMLnonFIX</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35048" name="RegistrationInstructions" value="o" sort="48" added="FIX.2.7">
+      <fixr:code id="35048" name="RegistrationInstructions" value="o" sort="47" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">RegistrationInstructions</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Registration Instructions message type may be used by institutions or retail intermediaries wishing to electronically submit registration information to a broker or fund manager (for CIV) for an order or for an allocation.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35049" name="RegistrationInstructionsResponse" value="p" sort="49" added="FIX.2.7">
+      <fixr:code id="35049" name="RegistrationInstructionsResponse" value="p" sort="48" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">RegistrationInstructionsResponse</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Registration Instructions Response message type may be used by broker or fund manager (for CIV) in response to a Registration Instructions message submitted by an institution or retail intermediary for an order or for an allocation.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35050" name="OrderMassCancelRequest" value="q" sort="50" added="FIX.2.7">
+      <fixr:code id="35050" name="OrderMassCancelRequest" value="q" sort="49" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">OrderMassCancelRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The order mass cancel request message requests the cancellation of all of the remaining quantity of a group of orders matching criteria specified within the request. NOTE: This message can only be used to cancel order messages (reduce the full quantity).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35051" name="OrderMassCancelReport" value="r" sort="51" added="FIX.2.7">
+      <fixr:code id="35051" name="OrderMassCancelReport" value="r" sort="50" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">OrderMassCancelReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Order Mass Cancel Report is used to acknowledge an Order Mass Cancel Request. Note that each affected order that is canceled is acknowledged with a separate Execution Report or Order Cancel Reject message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35052" name="NewOrderCross" value="s" sort="52" added="FIX.2.7">
+      <fixr:code id="35052" name="NewOrderCross" value="s" sort="51" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">NewOrderCross</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to submit a cross order into a market. The cross order contains two order sides (a buy and a sell). The cross order is identified by its CrossID.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35053" name="CrossOrderCancelReplaceRequest" value="t" sort="53" added="FIX.2.7">
+      <fixr:code id="35053" name="CrossOrderCancelReplaceRequest" value="t" sort="52" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CrossOrderCancelReplaceRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to modify a cross order previously submitted using the New Order - Cross message. See Order Cancel Replace Request for details concerning message usage.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35054" name="CrossOrderCancelRequest" value="u" sort="54" added="FIX.2.7">
+      <fixr:code id="35054" name="CrossOrderCancelRequest" value="u" sort="53" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CrossOrderCancelRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to fully cancel the remaining open quantity of a cross order.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35055" name="SecurityTypeRequest" value="v" sort="55" added="FIX.2.7">
+      <fixr:code id="35055" name="SecurityTypeRequest" value="v" sort="54" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityTypeRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Security Type Request message is used to return a list of security types available from a counterparty or market.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35056" name="SecurityTypes" value="w" sort="56" added="FIX.2.7">
+      <fixr:code id="35056" name="SecurityTypes" value="w" sort="55" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityTypes</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Security Type Request message is used to return a list of security types available from a counterparty or market.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35057" name="SecurityListRequest" value="x" sort="57" added="FIX.2.7">
+      <fixr:code id="35057" name="SecurityListRequest" value="x" sort="56" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityListRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Security List Request message is used to return a list of securities from the counterparty that match criteria provided on the request</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35058" name="SecurityList" value="y" sort="58" added="FIX.2.7">
+      <fixr:code id="35058" name="SecurityList" value="y" sort="57" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityList</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Security List message is used to return a list of securities that matches the criteria specified in a Security List Request.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35059" name="DerivativeSecurityListRequest" value="z" sort="59" added="FIX.2.7">
+      <fixr:code id="35059" name="DerivativeSecurityListRequest" value="z" sort="58" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">DerivativeSecurityListRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Derivative Security List Request message is used to return a list of securities from the counterparty that match criteria provided on the request</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35060" name="DerivativeSecurityList" value="AA" sort="60" added="FIX.2.7">
+      <fixr:code id="35060" name="DerivativeSecurityList" value="AA" sort="59" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">DerivativeSecurityList</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Derivative Security List message is used to return a list of securities that matches the criteria specified in a Derivative Security List Request.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35061" name="NewOrderMultileg" value="AB" sort="61" added="FIX.2.7">
+      <fixr:code id="35061" name="NewOrderMultileg" value="AB" sort="60" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">NewOrderMultileg</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The New Order - Multileg is provided to submit orders for securities that are made up of multiple securities, known as legs.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35062" name="MultilegOrderCancelReplace" value="AC" sort="62" added="FIX.2.7">
+      <fixr:code id="35062" name="MultilegOrderCancelReplace" value="AC" sort="61" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MultilegOrderCancelReplace</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to modify a multileg order previously submitted using the New Order - Multileg message. See Order Cancel Replace Request for details concerning message usage.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35063" name="TradeCaptureReportRequest" value="AD" sort="63" added="FIX.2.7">
+      <fixr:code id="35063" name="TradeCaptureReportRequest" value="AD" sort="62" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradeCaptureReportRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Trade Capture Report Request can be used to:</fixr:documentation>
@@ -1670,7 +1670,7 @@
           <fixr:documentation purpose="ELABORATION">• Subscribe for trade capture reports based upon selection criteria provided on the trade capture report request.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35064" name="TradeCaptureReport" value="AE" sort="64" added="FIX.2.7">
+      <fixr:code id="35064" name="TradeCaptureReport" value="AE" sort="63" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradeCaptureReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Trade Capture Report message can be:</fixr:documentation>
@@ -1681,25 +1681,25 @@
           <fixr:documentation purpose="ELABORATION">- Used to report unmatched and matched trades.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35065" name="OrderMassStatusRequest" value="AF" sort="65" added="FIX.2.7">
+      <fixr:code id="35065" name="OrderMassStatusRequest" value="AF" sort="64" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">OrderMassStatusRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The order mass status request message requests the status for orders matching criteria specified within the request.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35066" name="QuoteRequestReject" value="AG" sort="66" added="FIX.2.7">
+      <fixr:code id="35066" name="QuoteRequestReject" value="AG" sort="65" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">QuoteRequestReject</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Quote Request Reject message is used to reject Quote Request messages for all quoting models.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35067" name="RFQRequest" value="AH" sort="67" added="FIX.2.7">
+      <fixr:code id="35067" name="RFQRequest" value="AH" sort="66" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">RFQRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">In tradeable and restricted tradeable quoting markets – Quote Requests are issued by counterparties interested in ascertaining the market for an instrument. Quote Requests are then distributed by the market to liquidity providers who make markets in the instrument. The RFQ Request is used by liquidity providers to indicate to the market for which instruments they are interested in receiving Quote Requests. It can be used to register interest in receiving quote requests for a single instrument or for multiple instruments</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35068" name="QuoteStatusReport" value="AI" sort="68" added="FIX.2.7">
+      <fixr:code id="35068" name="QuoteStatusReport" value="AI" sort="67" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">QuoteStatusReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The quote status report message is used:</fixr:documentation>
@@ -1708,7 +1708,7 @@
           <fixr:documentation purpose="ELABORATION">• as a response to a Quote Response message in a negotiation dialog (see Volume 7 – PRODUCT: FIXED INCOME and USER GROUP: EXCHANGES AND MARKETS)</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35069" name="QuoteResponse" value="AJ" sort="69" added="FIX.2.7">
+      <fixr:code id="35069" name="QuoteResponse" value="AJ" sort="68" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">QuoteResponse</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The QuoteResponse(35=AJ) message is used for the following purposes:</fixr:documentation>
@@ -1719,43 +1719,43 @@
           <fixr:documentation purpose="ELABORATION">5. Follow-up or end a QuoteRequest(35=R) dialog that did not receive a response.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35070" name="Confirmation" value="AK" sort="70" added="FIX.2.7">
+      <fixr:code id="35070" name="Confirmation" value="AK" sort="69" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Confirmation</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Confirmation messages are used to provide individual trade level confirmations from the sell side to the buy side. In versions of FIX prior to version 4.4, this role was performed by the allocation message. Unlike the allocation message, the confirmation message operates at an allocation account (trade) level rather than block level, allowing for the affirmation or rejection of individual confirmations.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35071" name="PositionMaintenanceRequest" value="AL" sort="71" added="FIX.2.7">
+      <fixr:code id="35071" name="PositionMaintenanceRequest" value="AL" sort="70" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PositionMaintenanceRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Position Maintenance Request message allows the position owner to submit requests to the holder of a position which will result in a specific action being taken which will affect the position. Generally, the holder of the position is a central counter party or clearing organization but can also be a party providing investment services.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35072" name="PositionMaintenanceReport" value="AM" sort="72" added="FIX.2.7">
+      <fixr:code id="35072" name="PositionMaintenanceReport" value="AM" sort="71" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PositionMaintenanceReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Position Maintenance Report message is sent by the holder of a position in response to a Position Maintenance Request and is used to confirm that a request has been successfully processed or rejected.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35073" name="RequestForPositions" value="AN" sort="73" added="FIX.2.7">
+      <fixr:code id="35073" name="RequestForPositions" value="AN" sort="72" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">RequestForPositions</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Request For Positions message is used by the owner of a position to request a Position Report from the holder of the position, usually the central counter party or clearing organization. The request can be made at several levels of granularity.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35074" name="RequestForPositionsAck" value="AO" sort="74" added="FIX.2.7">
+      <fixr:code id="35074" name="RequestForPositionsAck" value="AO" sort="73" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">RequestForPositionsAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Request for Positions Ack message is returned by the holder of the position in response to a Request for Positions message. The purpose of the message is to acknowledge that a request has been received and is being processed.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35075" name="PositionReport" value="AP" sort="75" added="FIX.2.7">
+      <fixr:code id="35075" name="PositionReport" value="AP" sort="74" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PositionReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Position Report message is returned by the holder of a position in response to a Request for Position message. The purpose of the message is to report all aspects of a position and may be provided on a standing basis to report end of day positions to an owner.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35076" name="TradeCaptureReportRequestAck" value="AQ" sort="76" added="FIX.2.7">
+      <fixr:code id="35076" name="TradeCaptureReportRequestAck" value="AQ" sort="75" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradeCaptureReportRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Trade Capture Request Ack message is used to:</fixr:documentation>
@@ -1764,7 +1764,7 @@
           <fixr:documentation purpose="ELABORATION">- Indicate that no trades were found that matched the selection criteria specified on the Trade Capture Report Request or the Trade Capture Request was invalid for some business reason, such as request is not authorized, invalid or unknown instrument, party, trading session, etc.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35077" name="TradeCaptureReportAck" value="AR" sort="77" added="FIX.2.7">
+      <fixr:code id="35077" name="TradeCaptureReportAck" value="AR" sort="76" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradeCaptureReportAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Trade Capture Report Ack message can be:</fixr:documentation>
@@ -1772,91 +1772,91 @@
           <fixr:documentation purpose="ELABORATION">- Used to reject a trade capture report received from a counterparty.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35078" name="AllocationReport" value="AS" sort="78" added="FIX.2.7">
+      <fixr:code id="35078" name="AllocationReport" value="AS" sort="77" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AllocationReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Sent from sell-side to buy-side, sell-side to 3rd-party or 3rd-party to buy-side, the AllocationReport(35=AS) message (Claim) provides account breakdown of an order or set of orders plus any additional follow-up front-office information developed post-trade during the trade allocation, matching and calculation phase.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35079" name="AllocationReportAck" value="AT" sort="79" added="FIX.2.7">
+      <fixr:code id="35079" name="AllocationReportAck" value="AT" sort="78" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AllocationReportAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Allocation Report Ack message is used to acknowledge the receipt of and provide status for an Allocation Report message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35080" name="ConfirmationAck" value="AU" sort="80" added="FIX.2.7">
+      <fixr:code id="35080" name="ConfirmationAck" value="AU" sort="79" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ConfirmationAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Confirmation Ack (aka Affirmation) message is used to respond to a Confirmation message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35081" name="SettlementInstructionRequest" value="AV" sort="81" added="FIX.2.7">
+      <fixr:code id="35081" name="SettlementInstructionRequest" value="AV" sort="80" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SettlementInstructionRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Settlement Instruction Request message is used to request standing settlement instructions from another party.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35082" name="AssignmentReport" value="AW" sort="82" added="FIX.2.7">
+      <fixr:code id="35082" name="AssignmentReport" value="AW" sort="81" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AssignmentReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Assignment Reports are sent from a clearing house to counterparties, such as a clearing firm as a result of the assignment process.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35083" name="CollateralRequest" value="AX" sort="83" added="FIX.2.7">
+      <fixr:code id="35083" name="CollateralRequest" value="AX" sort="82" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CollateralRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">An initiator that requires collateral from a respondent sends a Collateral Request. The initiator can be either counterparty to a trade in a two party model or an intermediary such as an ATS or clearinghouse in a three party model. A Collateral Assignment is expected as a response to a request for collateral.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35084" name="CollateralAssignment" value="AY" sort="84" added="FIX.2.7">
+      <fixr:code id="35084" name="CollateralAssignment" value="AY" sort="83" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CollateralAssignment</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to assign collateral to cover a trading position. This message can be sent unsolicited or in reply to a Collateral Request message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35085" name="CollateralResponse" value="AZ" sort="85" added="FIX.2.7">
+      <fixr:code id="35085" name="CollateralResponse" value="AZ" sort="84" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CollateralResponse</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to respond to a Collateral Assignment message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35086" name="CollateralReport" value="BA" sort="86" added="FIX.2.7">
+      <fixr:code id="35086" name="CollateralReport" value="BA" sort="85" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CollateralReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to report collateral status when responding to a Collateral Inquiry message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35087" name="CollateralInquiry" value="BB" sort="87" added="FIX.2.7">
+      <fixr:code id="35087" name="CollateralInquiry" value="BB" sort="86" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CollateralInquiry</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to inquire for collateral status.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35088" name="NetworkCounterpartySystemStatusRequest" value="BC" sort="88" added="FIX.2.7">
+      <fixr:code id="35088" name="NetworkCounterpartySystemStatusRequest" value="BC" sort="87" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">NetworkCounterpartySystemStatusRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is send either immediately after logging on to inform a network (counterparty system) of the type of updates required or to at any other time in the FIX conversation to change the nature of the types of status updates required. It can also be used with a NetworkRequestType of Snapshot to request a one-off report of the status of a network (or counterparty) system. Finally this message can also be used to cancel a request to receive updates into the status of the counterparties on a network by sending a NetworkRequestStatusMessage with a NetworkRequestType of StopSubscribing.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35089" name="NetworkCounterpartySystemStatusResponse" value="BD" sort="89" added="FIX.2.7">
+      <fixr:code id="35089" name="NetworkCounterpartySystemStatusResponse" value="BD" sort="88" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">NetworkCounterpartySystemStatusResponse</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is sent in response to a Network (Counterparty System) Status Request Message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35090" name="UserRequest" value="BE" sort="90" added="FIX.2.7">
+      <fixr:code id="35090" name="UserRequest" value="BE" sort="89" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">UserRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is used to initiate a user action, logon, logout or password change. It can also be used to request a report on a user's status.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35091" name="UserResponse" value="BF" sort="91" added="FIX.2.7">
+      <fixr:code id="35091" name="UserResponse" value="BF" sort="90" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">UserResponse</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is used to respond to a user request message, it reports the status of the user after the completion of any action requested in the user request message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35092" name="CollateralInquiryAck" value="BG" sort="92" added="FIX.2.7">
+      <fixr:code id="35092" name="CollateralInquiryAck" value="BG" sort="91" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CollateralInquiryAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to respond to a Collateral Inquiry in the following situations:</fixr:documentation>
@@ -1865,414 +1865,414 @@
           <fixr:documentation purpose="ELABORATION">• When the Collateral Inquiry is invalid based upon the business rules of the counterparty.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35093" name="ConfirmationRequest" value="BH" sort="93" added="FIX.2.7">
+      <fixr:code id="35093" name="ConfirmationRequest" value="BH" sort="92" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ConfirmationRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Confirmation Request message is used to request a Confirmation message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35094" name="ContraryIntentionReport" value="BO" sort="94" added="FIX.2.7">
+      <fixr:code id="35094" name="ContraryIntentionReport" value="BO" sort="93" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ContraryIntentionReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Contrary Intention Report is used for reporting of contrary expiration quantities for Saturday expiring options. This information is required by options exchanges for regulatory purposes.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35095" name="SecurityDefinitionUpdateReport" value="BP" sort="95" added="FIX.2.7">
+      <fixr:code id="35095" name="SecurityDefinitionUpdateReport" value="BP" sort="94" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityDefinitionUpdateReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is used for reporting updates to a product security master file. Updates could be the result of corporate actions or other business events. Updates may include additions, modifications or deletions.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35096" name="SecurityListUpdateReport" value="BK" sort="96" added="FIX.2.7">
+      <fixr:code id="35096" name="SecurityListUpdateReport" value="BK" sort="95" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityListUpdateReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Security List Update Report is used for reporting updates to a Contract Security Masterfile. Updates could be due to Corporate Actions or other business events. Update may include additions, modifications and deletions.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35097" name="AdjustedPositionReport" value="BL" sort="97" added="FIX.2.7">
+      <fixr:code id="35097" name="AdjustedPositionReport" value="BL" sort="96" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AdjustedPositionReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to report changes in position, primarily in equity options, due to modifications to the underlying due to corporate actions</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35098" name="AllocationInstructionAlert" value="BM" sort="98" added="FIX.2.7">
+      <fixr:code id="35098" name="AllocationInstructionAlert" value="BM" sort="97" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AllocationInstructionAlert</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is used in a 3-party allocation model (buy-side and sell-side using a central clearing entity) where notification of group creation and group updates to counterparties is needed. The message will also carry trade information that comprised the group to the counterparties.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35099" name="ExecutionAck" value="BN" sort="99" added="FIX.2.7">
+      <fixr:code id="35099" name="ExecutionAck" value="BN" sort="98" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ExecutionAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Execution Report Acknowledgement message is an optional message that provides dual functionality to notify a trading partner that an electronically received execution has either been accepted or rejected (DK'd).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35100" name="TradingSessionList" value="BJ" sort="100" added="FIX.2.7">
+      <fixr:code id="35100" name="TradingSessionList" value="BJ" sort="99" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradingSessionList</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Trading Session List message is sent as a response to a Trading Session List Request. The Trading Session List should contain the characteristics of the trading session and the current state of the trading session.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35101" name="TradingSessionListRequest" value="BI" sort="101" added="FIX.2.7">
+      <fixr:code id="35101" name="TradingSessionListRequest" value="BI" sort="100" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradingSessionListRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Trading Session List Request is used to request a list of trading sessions available in a market place and the state of those trading sessions. A successful request will result in a response from the counterparty of a Trading Session List (MsgType=BJ) message that contains a list of zero or more trading sessions.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35102" name="SettlementObligationReport" value="BQ" sort="102">
+      <fixr:code id="35102" name="SettlementObligationReport" value="BQ" sort="101">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SettlementObligationReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Settlement Obligation Report message provides a central counterparty, institution, or individual counterparty with a capacity for reporting the final details of a currency settlement obligation.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35103" name="DerivativeSecurityListUpdateReport" value="BR" sort="103" added="FIX.2.7">
+      <fixr:code id="35103" name="DerivativeSecurityListUpdateReport" value="BR" sort="102" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">DerivativeSecurityListUpdateReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Derivative Security List Update Report message is used to send updates to an option family or the strikes that comprise an option family.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35104" name="TradingSessionListUpdateReport" value="BS" sort="104" added="FIX.2.7">
+      <fixr:code id="35104" name="TradingSessionListUpdateReport" value="BS" sort="103" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradingSessionListUpdateReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Trading Session List Update Report is used by marketplaces to provide intra-day updates of trading sessions when there are changes to one or more trading sessions.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35105" name="MarketDefinitionRequest" value="BT" sort="105" added="FIX.2.7">
+      <fixr:code id="35105" name="MarketDefinitionRequest" value="BT" sort="104" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDefinitionRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Market Definition Request message is used to request for market structure information from the Respondent that receives this request.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35106" name="MarketDefinition" value="BU" sort="106" added="FIX.2.7">
+      <fixr:code id="35106" name="MarketDefinition" value="BU" sort="105" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDefinition</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The MarketDefinition(35=BU) message is used to respond to MarketDefinitionRequest(35=BT). In a subscription, it will be used to provide the initial snapshot of the information requested. Subsequent updates are provided by the MarketDefinitionUpdateReport(35=BV).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35107" name="MarketDefinitionUpdateReport" value="BV" sort="107" added="FIX.2.7">
+      <fixr:code id="35107" name="MarketDefinitionUpdateReport" value="BV" sort="106" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDefinitionUpdateReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">In a subscription for market structure information, this message is used once the initial snapshot of the information has been sent using the MarketDefinition(35=BU) message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35108" name="ApplicationMessageRequest" value="BW" sort="108" added="FIX.2.7">
+      <fixr:code id="35108" name="ApplicationMessageRequest" value="BW" sort="107" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ApplicationMessageRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is used to request a retransmission of a set of one or more messages generated by the application specified in RefApplID (1355).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35109" name="ApplicationMessageRequestAck" value="BX" sort="109" added="FIX.2.7">
+      <fixr:code id="35109" name="ApplicationMessageRequestAck" value="BX" sort="108" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ApplicationMessageRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is used to acknowledge an Application Message Request providing a status on the request (i.e. whether successful or not). This message does not provide the actual content of the messages to be resent.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35110" name="ApplicationMessageReport" value="BY" sort="110" added="FIX.2.7">
+      <fixr:code id="35110" name="ApplicationMessageReport" value="BY" sort="109" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">ApplicationMessageReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is used for three difference purposes: to reset the ApplSeqNum (1181) of a specified ApplID (1180). to indicate that the last message has been sent for a particular ApplID, or as a keep-alive mechanism for ApplIDs with infrequent message traffic.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35111" name="OrderMassActionReport" value="BZ" sort="111" added="FIX.2.7">
+      <fixr:code id="35111" name="OrderMassActionReport" value="BZ" sort="110" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">OrderMassActionReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Order Mass Action Report is used to acknowledge an Order Mass Action Request. Note that each affected order that is suspended or released or canceled is acknowledged with a separate Execution Report for each order.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35112" name="OrderMassActionRequest" value="CA" sort="112" added="FIX.2.7">
+      <fixr:code id="35112" name="OrderMassActionRequest" value="CA" sort="111" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">OrderMassActionRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Order Mass Action Request message can be used to request the suspension or release of a group of orders that match the criteria specified within the request. This is equivalent to individual Order Cancel Replace Requests for each order with or without adding "S" to the ExecInst values. It can also be used for mass order cancellation.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35113" name="UserNotification" value="CB" sort="113" added="FIX.2.7">
+      <fixr:code id="35113" name="UserNotification" value="CB" sort="112" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">UserNotification</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The User Notification message is used to notify one or more users of an event or information from the sender of the message. This message is usually sent unsolicited from a marketplace (e.g. Exchange, ECN) to a market participant.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35114" name="StreamAssignmentRequest" value="CC" sort="114" added="FIX.2.7">
+      <fixr:code id="35114" name="StreamAssignmentRequest" value="CC" sort="113" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">StreamAssignmentRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">In certain markets where market data aggregators fan out to end clients the pricing streams provided by the price makers, the price maker may assign the clients to certain pricing streams that the price maker publishes via the aggregator. An example of this use is in the FX markets where clients may be assigned to different pricing streams based on volume bands and currency pairs.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35115" name="StreamAssignmentReport" value="CD" sort="115" added="FIX.2.7">
+      <fixr:code id="35115" name="StreamAssignmentReport" value="CD" sort="114" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">StreamAssignmentReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The StreamAssignmentReport(35=CD) message is in response to the StreamAssignmentRequest(35=CC) message. It provides information back to the aggregator as to which clients to assign to receive which price stream based on requested CCY pair. This message can be sent unsolicited to the Aggregator from the Price Maker.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35116" name="StreamAssignmentReportACK" value="CE" sort="116" added="FIX.2.7">
+      <fixr:code id="35116" name="StreamAssignmentReportACK" value="CE" sort="115" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">StreamAssignmentReportACK</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is used to respond to the Stream Assignment Report, to either accept or reject an unsolicited assingment.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35117" name="PartyDetailsListRequest" value="CF" sort="117" added="FIX.2.7">
+      <fixr:code id="35117" name="PartyDetailsListRequest" value="CF" sort="116" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyDetailsListRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyDetailsListRequest is used to request party detail information.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35118" name="PartyDetailsListReport" value="CG" sort="118" added="FIX.2.7">
+      <fixr:code id="35118" name="PartyDetailsListReport" value="CG" sort="117" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyDetailsListReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyDetailsListReport message is used to disseminate party details between counterparties. PartyDetailsListReport messages may be sent in response to a PartyDetailsListRequest message or sent unsolicited.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35119" name="MarginRequirementInquiry" value="CH" sort="119" added="FIX.2.7" updated="FIX.Latest" updatedEP="306">
+      <fixr:code id="35119" name="MarginRequirementInquiry" value="CH" sort="118" added="FIX.2.7" updated="FIX.Latest" updatedEP="306">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarginRequirementInquiry</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The purpose of this message is to initiate a margin requirement inquiry for a margin account. The inquiry may be submitted at the detail level or the summary level. It can also be used to inquire margin excess/deficit or net position information. Margin excess/deficit will provide information about the surplus or shortfall compared to the previous trading day or a more recent margin calculation. An inquiry for net position information will trigger one or more PositionReport messages instead of one or more MarginRequirementReport messages. If the inquiry is made at the detail level, an Instrument block must be provided with the desired level of detail. If the inquiry is made at the summary level, the Instrument block is not provided, implying a summary request is being made. For example, if the inquiring firm specifies the Security Type of "FUT" in the Instrument block, then a detail report will be generated containing the margin requirements for all futures positions for the inquiring account. Similarly, if the inquiry is made at the summary level, the report will contain the total margin requirement aggregated to the margin account level.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35120" name="MarginRequirementInquiryAck" value="CI" sort="120" added="FIX.2.7">
+      <fixr:code id="35120" name="MarginRequirementInquiryAck" value="CI" sort="119" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarginRequirementInquiryAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to respond to a Margin Requirement Inquiry.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35121" name="MarginRequirementReport" value="CJ" sort="121" added="FIX.2.7">
+      <fixr:code id="35121" name="MarginRequirementReport" value="CJ" sort="120" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarginRequirementReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The Margin Requirement Report returns information about margin requirement either as on overview across all margin accounts or on a detailed level due to the inquiry making use of the optional Instrument component block. Application sequencing can be used to re-request a range of reports.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35122" name="PartyDetailsListUpdateReport" value="CK" sort="122" added="FIX.2.7">
+      <fixr:code id="35122" name="PartyDetailsListUpdateReport" value="CK" sort="121" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyDetailsListUpdateReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyDetailsListUpdateReport(35=CK) is used to disseminate updates to party detail information.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35123" name="PartyRiskLimitsRequest" value="CL" sort="123" added="FIX.2.7">
+      <fixr:code id="35123" name="PartyRiskLimitsRequest" value="CL" sort="122" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyRiskLimitsRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyRiskLimitsRequest message is used to request for risk information for specific parties, specific party roles or specific instruments.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35124" name="PartyRiskLimitsReport" value="CM" sort="124" added="FIX.2.7">
+      <fixr:code id="35124" name="PartyRiskLimitsReport" value="CM" sort="123" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyRiskLimitsReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyRiskLimitsReport message is used to communicate party risk limits. The message can either be sent as a response to the PartyRiskLimitsRequest message or can be published unsolicited.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35125" name="SecurityMassStatusRequest" value="CN" sort="125" added="FIX.2.7">
+      <fixr:code id="35125" name="SecurityMassStatusRequest" value="CN" sort="124" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityMassStatusRequest</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35126" name="SecurityMassStatus" value="CO" sort="126" added="FIX.2.7">
+      <fixr:code id="35126" name="SecurityMassStatus" value="CO" sort="125" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityMassStatus</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35127" name="AccountSummaryReport" value="CQ" sort="127" added="FIX.2.7" updated="FIX.Latest" updatedEP="306">
+      <fixr:code id="35127" name="AccountSummaryReport" value="CQ" sort="126" added="FIX.2.7" updated="FIX.Latest" updatedEP="306">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AccountSummaryReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The AccountSummaryReport is provided by the clearinghouse to its clearing members on a daily basis. It contains margin, settlement, collateral and pay/collect data for each clearing member level account type. Clearing member account types will be described through use of the Parties component and PtysSubGrp sub-component. In certain usages, the clearing members can send the AccountSummaryReport message to the clearinghouse as needed. For example, clearing members can send this message to the clearinghouse to identify the value of collateral for each customer (to satisfy CFTC Legally Segregated Operationally Commingled (LSOC) regulatory reporting obligations). Clearing organizations can also send the AccountSummaryReport message to regulators to meet regulatory reporting obligations. For example, clearing organizations can use this message to submit daily reports for each clearing member ("CM") by house origin and by each customer origin for all futures, options, and swaps positions, and all securities positions held in a segregated account or pursuant to a cross margining agreement, to a regulator (e.g. to the CFTC to meet Part 39, Section 39.19 reporting obligations).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35128" name="PartyRiskLimitsUpdateReport" value="CR" sort="128" added="FIX.2.7">
+      <fixr:code id="35128" name="PartyRiskLimitsUpdateReport" value="CR" sort="127" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyRiskLimitsUpdateReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyRiskLimitsUpdateReport(35=CR) is used to convey incremental changes to risk limits. It is similar to the regular report but uses the PartyRiskLimitsUpdateGrp component instead of the PartyRiskLimitsGrp component to include an update action.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35129" name="PartyRiskLimitsDefinitionRequest" value="CS" sort="129" added="FIX.2.7">
+      <fixr:code id="35129" name="PartyRiskLimitsDefinitionRequest" value="CS" sort="128" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyRiskLimitsDefinitionRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">PartyRiskLimitDefinitionRequest is used for defining new risk limits.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35130" name="PartyRiskLimitsDefinitionRequestAck" value="CT" sort="130" added="FIX.2.7">
+      <fixr:code id="35130" name="PartyRiskLimitsDefinitionRequestAck" value="CT" sort="129" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyRiskLimitsDefinitionRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">PartyRiskLimitDefinitionRequestAck is used for accepting (with or without changes) or rejecting the definition of risk limits.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35131" name="PartyEntitlementsRequest" value="CU" sort="131" added="FIX.2.7">
+      <fixr:code id="35131" name="PartyEntitlementsRequest" value="CU" sort="130" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyEntitlementsRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyEntitlementsRequest message is used to request for entitlement information for one or more party(-ies), specific party role(s), or specific instruments(s).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35132" name="PartyEntitlementsReport" value="CV" sort="132" added="FIX.2.7">
+      <fixr:code id="35132" name="PartyEntitlementsReport" value="CV" sort="131" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyEntitlementsReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyEntitlementsReport is used to report entitlements for one or more parties, party role(s), or specific instrument(s).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35133" name="QuoteAck" value="CW" sort="133" added="FIX.2.7">
+      <fixr:code id="35133" name="QuoteAck" value="CW" sort="132" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">QuoteAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The QuoteAck(35=CW) message is used to acknowledge a Quote(35=S) submittal or request to cancel an individual quote using the QuoteCancel(35=Z) message during a Quote/Negotiation dialog.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35134" name="PartyDetailsDefinitionRequest" value="CX" sort="134" added="FIX.2.7">
+      <fixr:code id="35134" name="PartyDetailsDefinitionRequest" value="CX" sort="133" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyDetailsDefinitionRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyDetailsDefinitionRequest(35=CX) is used for defining new parties and modifying or deleting existing parties information, including the relationships between parties.</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The recipient of the message responds with a PartyDetailsDefinitionRequestAck(35=CY) to indicate whether the request was accepted or rejected.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35135" name="PartyDetailsDefinitionRequestAck" value="CY" sort="135" added="FIX.2.7">
+      <fixr:code id="35135" name="PartyDetailsDefinitionRequestAck" value="CY" sort="134" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyDetailsDefinitionRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyDetailsDefinitionRequestAck(35=CY) is used as a response to the PartyDetailsDefinitionRequest(35=CX) message. The request can be accepted (with or without changes) or rejected.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35136" name="PartyEntitlementsUpdateReport" value="CZ" sort="136" added="FIX.2.7">
+      <fixr:code id="35136" name="PartyEntitlementsUpdateReport" value="CZ" sort="135" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyEntitlementsUpdateReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyEntitlementsUpdateReport(35=CZ) is used to convey incremental changes to party entitlements. It is similar to the PartyEntitlementsReport(35=CV). This message uses the PartyEntitlementsUpdateGrp component which includes the ability to specify an update action using ListUpdateAction(1324).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35137" name="PartyEntitlementsDefinitionRequest" value="DA" sort="137" added="FIX.2.7">
+      <fixr:code id="35137" name="PartyEntitlementsDefinitionRequest" value="DA" sort="136" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyEntitlementsDefinitionRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyEntitlementsDefinitionRequest(35=DA) is used for defining new entitlements, and modifying or deleting existing entitlements for the specified party(-ies).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35138" name="PartyEntitlementsDefinitionRequestAck" value="DB" sort="138" added="FIX.2.7">
+      <fixr:code id="35138" name="PartyEntitlementsDefinitionRequestAck" value="DB" sort="137" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyEntitlementsDefinitionRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyEntitlementsDefinitionRequestAck(35=DB) is used as a response to the PartyEntitlemensDefinitionRequest(35=DA) to accept (with or without changes) or reject the definition of party entitlements.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35139" name="TradeMatchReport" value="DC" sort="139" added="FIX.2.7">
+      <fixr:code id="35139" name="TradeMatchReport" value="DC" sort="138" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradeMatchReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The TradeMatchReport(35=DC) message is used by exchanges and ECN’s to report matched trades to central counterparties (CCPs) as an atomic event. The message is used to express the one-to-one, one-to-many and many-to-many matches as well as implied matches in which more complex instruments can match with simpler instruments.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35140" name="TradeMatchReportAck" value="DD" sort="140" added="FIX.2.7">
+      <fixr:code id="35140" name="TradeMatchReportAck" value="DD" sort="139" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradeMatchReportAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The TradeMatchReportAck(35=DD) is used to respond to theTradeMatchReport(35=DC) message. It may be used to report on the status of the request (e.g. accepting the request or rejecting the request).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35141" name="PartyRiskLimitsReportAck" value="DE" sort="141" added="FIX.2.7">
+      <fixr:code id="35141" name="PartyRiskLimitsReportAck" value="DE" sort="140" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyRiskLimitsReportAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">PartyRiskLimitsReportAck is an optional message used as a response to the PartyRiskLimitReport(35=CM) or PartyRiskLimitUpdateReport(35=CR) messages to acknowledge or reject those messages.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35142" name="PartyRiskLimitCheckRequest" value="DF" sort="142" added="FIX.2.7">
+      <fixr:code id="35142" name="PartyRiskLimitCheckRequest" value="DF" sort="141" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyRiskLimitCheckRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">PartyRiskLimitCheckRequest is used to request for approval of credit or risk limit amount intended to be used by a party in a transaction from another party that holds the information.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35143" name="PartyRiskLimitCheckRequestAck" value="DG" sort="143" added="FIX.2.7">
+      <fixr:code id="35143" name="PartyRiskLimitCheckRequestAck" value="DG" sort="142" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyRiskLimitCheckRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">PartyRiskLimitCheckRequestAck is used to acknowledge a PartyRiskLimitCheckRequest(35=DF) message and to respond whether the limit check request was approved or not. When used to accept the PartyRiskLimitCheckRequest(35=DF) message the Respondent may also include the limit amount that was approved.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35144" name="PartyActionRequest" value="DH" sort="144" added="FIX.2.7">
+      <fixr:code id="35144" name="PartyActionRequest" value="DH" sort="143" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyActionRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PartyActionRequest message is used suspend or halt the specified party from further trading activities at the Respondent. The Respondent must respond with a PartyActionReport(35=DI) message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35145" name="PartyActionReport" value="DI" sort="145" added="FIX.2.7">
+      <fixr:code id="35145" name="PartyActionReport" value="DI" sort="144" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PartyActionReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">Used to respond to the PartyActionRequest(35=DH) message, indicating whether the request has been received, accepted or rejected. Can also be used in an unsolicited manner to report party actions, e.g. reinstatements after a manual intervention out of band.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35146" name="MassOrder" value="DJ" sort="146" added="FIX.2.7">
+      <fixr:code id="35146" name="MassOrder" value="DJ" sort="145" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MassOrder</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The MassOrder(35=DJ) message can be used to add, modify or delete multiple unrelated orders with a single message. Apart from clearing related attributes, only the key order attributes for high performance trading are available.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35147" name="MassOrderAck" value="DK" sort="147" added="FIX.2.7">
+      <fixr:code id="35147" name="MassOrderAck" value="DK" sort="146" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MassOrderAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The mass order acknowledgement message is used to acknowledge the receipt of and the status for a MassOrder(35=DJ) message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35148" name="PositionTransferInstruction" value="DL" sort="148" added="FIX.2.7">
+      <fixr:code id="35148" name="PositionTransferInstruction" value="DL" sort="147" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PositionTransferInstruction</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PositionTransferInstruction(35=DL) is sent by clearing firms to CCPs to initiate position transfers, or to accept or decline position transfers.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35149" name="PositionTransferInstructionAck" value="DM" sort="149" added="FIX.2.7">
+      <fixr:code id="35149" name="PositionTransferInstructionAck" value="DM" sort="148" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PositionTransferInstructionAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PositionTransferInstructionAck(35=DM) is sent by CCPs to clearing firms to acknowledge position transfer instructions, and to report errors processing position transfer instructions.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35150" name="PositionTransferReport" value="DN" sort="150" added="FIX.2.7">
+      <fixr:code id="35150" name="PositionTransferReport" value="DN" sort="149" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PositionTransferReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The PositionTransferReport(35=DN) is sent by CCPs to clearing firms indicating of positions that are to be transferred to the clearing firm, or to report on status of the transfer to the clearing firms involved in the transfer process.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35151" name="MarketDataStatisticsRequest" value="DO" sort="151" added="FIX.2.7">
+      <fixr:code id="35151" name="MarketDataStatisticsRequest" value="DO" sort="150" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDataStatisticsRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The MarketDataStatisticsRequest(35=DO) is used to request for statistical data. The simple form is to use an identifier (MDStatisticID(2475)) assigned by the market place which would denote a pre-defined statistical report. Alternatively, or also in addition, the request can define a number of parameters for the desired statistical information.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35152" name="MarketDataStatisticsReport" value="DP" sort="152" added="FIX.2.7">
+      <fixr:code id="35152" name="MarketDataStatisticsReport" value="DP" sort="151" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDataStatisticsReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The MarketDataStatisticsReport(35=DP) is used to provide unsolicited statistical information or in response to a specific request. Each report contains a set of statistics for a single entity which could be a market, a market segment, a security list or an instrument.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35153" name="CollateralReportAck" value="DQ" sort="153" added="FIX.2.7">
+      <fixr:code id="35153" name="CollateralReportAck" value="DQ" sort="152" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CollateralReportAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">CollateralReportAck(35=DQ) is used as a response to the CollateralReport(35=BA). It can be used to reject a CollateralReport(35=BA) when the content of the report is invalid based on the business rules of the receiver. The message may also be used to acknowledge receipt of a valid CollateralReport(35=BA).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35154" name="MarketDataReport" value="DR" sort="154" added="FIX.2.7">
+      <fixr:code id="35154" name="MarketDataReport" value="DR" sort="153" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDataReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The MarketDataReport(35=DR) message is used to provide delimiting references (e.g. start and end markers in a continuous broadcast) and details about the number of market data messages sent in a given distribution cycle.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35155" name="CrossRequest" value="DS" sort="155" added="FIX.2.7">
+      <fixr:code id="35155" name="CrossRequest" value="DS" sort="154" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CrossRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The CrossRequest(35=DS) message is used to indicate the submission of orders or quotes that may result in a crossed trade.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35156" name="CrossRequestAck" value="DT" sort="156" added="FIX.2.7">
+      <fixr:code id="35156" name="CrossRequestAck" value="DT" sort="155" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">CrossRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">The CrossRequestAck(35=DT) message is used to confirm the receipt of a CrossRequest(35=DS) message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35157" name="AllocationInstructionAlertRequest" value="DU" sort="157" added="FIX.2.7">
+      <fixr:code id="35157" name="AllocationInstructionAlertRequest" value="DU" sort="156" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AllocationInstructionAlertRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is used in a clearinghouse 3-party allocation model to request for AllocationInstructionAlert(35=BM) from the clearinghouse. The request may be used to obtain a one-time notification of the status of an allocation group.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35158" name="AllocationInstructionAlertRequestAck" value="DV" sort="158" added="FIX.2.7">
+      <fixr:code id="35158" name="AllocationInstructionAlertRequestAck" value="DV" sort="157" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AllocationInstructionAlertRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message is used in a clearinghouse 3-party allocation model to acknowledge a AllocationInstructionAlertRequest(35=DU) message for an AllocationInstructionAlert(35=BM) message from the clearinghouse.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35159" name="TradeAggregationRequest" value="DW" sort="159" added="FIX.2.7">
+      <fixr:code id="35159" name="TradeAggregationRequest" value="DW" sort="158" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradeAggregationRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">TradeAggregationRequest(35=DW) is used to request that the identified trades between the initiator and respondent be aggregated together for further processing.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35160" name="TradeAggregationReport" value="DX" sort="160" added="FIX.2.7">
+      <fixr:code id="35160" name="TradeAggregationReport" value="DX" sort="159" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradeAggregationReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">TradeAggregationReport(35=DX) is used to respond to the TradeAggregationRequest(35=DW) message. It provides the status of the request (e.g. accepted or rejected) and may also provide additional information supplied by the respondent.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35161" name="PayManagementReport" value="EA" sort="161" added="FIX.2.7">
+      <fixr:code id="35161" name="PayManagementReport" value="EA" sort="160" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PayManagementReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">PayManagementReport(35=EA) may be used to respond to the PayManagementRequest(35=DY) message. It provides the status of the request (e.g. accepted, disputed) and may provide additional information related to the request.</fixr:documentation>
@@ -2280,124 +2280,148 @@
           <fixr:documentation purpose="ELABORATION">PayManagementReport(35=EA) may also be sent unsolicited to report the progress status of the payment itself with PayReportTransType(2804)=2 (Status).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35162" name="PayManagementReportAck" value="EB" sort="162" added="FIX.2.7">
+      <fixr:code id="35162" name="PayManagementReportAck" value="EB" sort="161" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PayManagementReportAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">PayManagementReportAck(35=EB) is used as a response to the PayManagementReport(35=EA) message. It may be used to accept, reject or dispute the details of the PayManagementReport(35=EA) depending on the business rules of the receiver. This message may also be used to acknowledge the receipt of a PayManagementReport(35=EA) message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35163" name="PayManagementRequest" value="DY" sort="163" added="FIX.2.7">
+      <fixr:code id="35163" name="PayManagementRequest" value="DY" sort="162" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PayManagementRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">PayManagementRequest(35=DY) message is used to communicate a future or expected payment to be made or received related to a trade or contract after its settlement.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35164" name="PayManagementRequestAck" value="DZ" sort="164" added="FIX.2.7">
+      <fixr:code id="35164" name="PayManagementRequestAck" value="DZ" sort="163" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">PayManagementRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">PayManagementRequestAck(35=DZ) is used to acknowledge the receipt of the PayManagementRequest(35=DY) message (i.e. a technical acknowledgement of receipt). Acceptance or rejection of the request is reported in the corresponding PayManagementReport(35=EA).</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35165" name="SettlementStatusRequest" value="EC" sort="165" added="FIX.2.7">
+      <fixr:code id="35165" name="SettlementStatusRequest" value="EC" sort="164" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SettlementStatusRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">SettlementStatusRequest(35=EC) is used to request for the settlement status of a trade.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35166" name="SettlementStatusRequestAck" value="ED" sort="166" added="FIX.2.7">
+      <fixr:code id="35166" name="SettlementStatusRequestAck" value="ED" sort="165" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SettlementStatusRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">SettlementStatusRequestAck(35=ED) is used to respond to the SettlementStatusRequest(35=EC) to acknowledge the request and provide status for the request message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35167" name="SettlementStatusReport" value="EE" sort="167" added="FIX.2.7">
+      <fixr:code id="35167" name="SettlementStatusReport" value="EE" sort="166" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SettlementStatusReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">SettlementStatusReport(35=EE) is a response to the SettlementStatusRequest(35=EC) to provide settlement status for the requested trade. It may also be sent unsolicited without an explicit request message by the party able to provide the settlement status for the trade identified in the report message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35168" name="SettlementStatusReportAck" value="EF" sort="168" added="FIX.2.7">
+      <fixr:code id="35168" name="SettlementStatusReportAck" value="EF" sort="167" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SettlementStatusReportAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">SettlementStatusReportAck(35=EF) is used to respond to the SettlementStatusReport(35=EE) to acknowledge or reject the report.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35169" name="SecurityRiskMetricsReport" value="EG" sort="169" added="FIX.2.7">
+      <fixr:code id="35169" name="SecurityRiskMetricsReport" value="EG" sort="168" added="FIX.2.7">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityRiskMetricsReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">SecurityRiskMetricsReport(35=EG) is used for publishing the risk metrics, valuation metrics or analytics of one or more securities, or for an option series.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35170" name="AlgoCertificateRequest" value="EH" sort="170" added="FIX.Latest" addedEP="292">
+      <fixr:code id="35170" name="AlgoCertificateRequest" value="EH" sort="169" added="FIX.Latest" addedEP="292">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AlgoCertificateRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">AlgoCertificateRequest(35=EH) is used to request algo testing certificate information for one or more algorithms.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35171" name="AlgoCertificateRequestAck" value="EI" sort="171" added="FIX.Latest" addedEP="292">
+      <fixr:code id="35171" name="AlgoCertificateRequestAck" value="EI" sort="170" added="FIX.Latest" addedEP="292">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AlgoCertificateRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">AlgoCertificateRequestAck(35=EI) is used to respond to the AlgoCertificateRequest(35=EH) to acknowledge the request and provide status for the request message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35172" name="AlgoCertificateReport" value="EJ" sort="172" added="FIX.Latest" addedEP="292">
+      <fixr:code id="35172" name="AlgoCertificateReport" value="EJ" sort="171" added="FIX.Latest" addedEP="292">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AlgoCertificateReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">AlgoCertificateReport(35=EJ) is a response to the AlgoCertificateRequest(35=EH) to certify an algo. It may also be sent unsolicited without an explicit request message by the party able to provide certificate information for the algo identified in the report message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35173" name="AlgoCertificateReportAck" value="EK" sort="173" added="FIX.Latest" addedEP="292">
+      <fixr:code id="35173" name="AlgoCertificateReportAck" value="EK" sort="172" added="FIX.Latest" addedEP="292">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">AlgoCertificateReportAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">AlgoCertificateReportAck(35=EK) is used to respond to the AlgoCertificateReport(35=EJ) to acknowledge or reject the report message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35174" name="TestSuiteDefinitionRequest" value="EL" sort="174" added="FIX.Latest" addedEP="292">
+      <fixr:code id="35174" name="TestSuiteDefinitionRequest" value="EL" sort="173" added="FIX.Latest" addedEP="292">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TestSuiteDefinitionRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">TestSuiteDefinitionRequest(35=EL) is used to convey to the test system the suite of test scenarios to perform.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35175" name="TestSuiteDefinitionRequestAck" value="EM" sort="175" added="FIX.Latest" addedEP="292">
+      <fixr:code id="35175" name="TestSuiteDefinitionRequestAck" value="EM" sort="174" added="FIX.Latest" addedEP="292">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TestSuiteDefinitionRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">TestSuiteDefinitionRequestAck(35=EM) is used to respond to the TestSuiteDefinitionRequest(35= EL) to acknowledge the request and provide status for the request message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35176" name="TestActionRequest" value="EN" sort="176" added="FIX.Latest" addedEP="292">
+      <fixr:code id="35176" name="TestActionRequest" value="EN" sort="175" added="FIX.Latest" addedEP="292">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TestActionRequest</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">TestActionRequest(35=EN) is used to manage test executions or request for testing activity state of the identified test suite.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35177" name="TestActionRequestAck" value="EO" sort="177" added="FIX.Latest" addedEP="292">
+      <fixr:code id="35177" name="TestActionRequestAck" value="EO" sort="176" added="FIX.Latest" addedEP="292">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TestActionRequestAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">TestActionRequestAck(35=EO) is used to respond to the TestActionRequest(35=EN) to acknowledge the request and provide status for the request message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35178" name="TestActionReport" value="EP" sort="178" added="FIX.Latest" addedEP="292">
+      <fixr:code id="35178" name="TestActionReport" value="EP" sort="177" added="FIX.Latest" addedEP="292">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TestActionReport</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">TestActionReport(35=EP) is used to report the testing results of the identified test suite that has been executed with TestActionRequest(35=EN). In the context of algorithmic trading, the results may be used to create a certificate for the algorithm upon meeting the success criteria.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35179" name="MarketDataAck" value="EQ" sort="179" added="FIX.Latest" addedEP="300">
+      <fixr:code id="35179" name="MarketDataAck" value="EQ" sort="178" added="FIX.Latest" addedEP="300">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">MarketDataAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message may be used as a response to the MarketDataSnapshotFullRefresh(35=W) and MarketDataIncrementalRefresh(35=X) messages.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35180" name="SecurityStatusAck" value="ER" sort="180" added="FIX.Latest" addedEP="300">
+      <fixr:code id="35180" name="SecurityStatusAck" value="ER" sort="179" added="FIX.Latest" addedEP="300">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">SecurityStatusAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message may be used as a response to the SecurityStatus(35=f) message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="35181" name="TradingSessionStatusAck" value="ES" sort="181" added="FIX.Latest" addedEP="300">
+      <fixr:code id="35181" name="TradingSessionStatusAck" value="ES" sort="180" added="FIX.Latest" addedEP="300">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">TradingSessionStatusAck</fixr:documentation>
           <fixr:documentation purpose="ELABORATION">This message may be used as a response to the TradingSessionStatus(35=h) message.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:code id="35182" name="ParameterSetRequest" value="ET" sort="181" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">ParameterSetRequest</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">ParameterSetRequest(35=ET) is used to request data parameter sets based on filter criteria.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:code id="35183" name="ParameterSetRequestAck" value="EU" sort="182" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">ParameterSetRequestAck</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">ParameterSetRequestAck(35=EU) is used to respond to the ParameterSetRequest(35=ET) message to acknowledge the request and provide status for the request message.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:code id="35184" name="ParameterSetReport" value="EV" sort="183" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">ParameterSetReport</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">ParameterSetReport(35=EV) is used to respond to the ParameterSetRequest(35=ET) message to provide data parameter sets. It may also be sent unsolicited without an explicit request message.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:code id="35185" name="ParameterSetReportAck" value="EW" sort="184" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">ParameterSetReportAck</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">ParameterSetReportAck(35=EW) is used to respond to the ParameterSetReport(35=EV) message to acknowledge the report and provide status for the report message.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
       <fixr:annotation>
@@ -6467,9 +6491,10 @@
       </fixr:annotation>
     </fixr:codeSet>
     <fixr:codeSet id="263" name="SubscriptionRequestTypeCodeSet" type="char" added="FIX.4.2">
-      <fixr:code id="263001" name="Snapshot" value="0" sort="1" added="FIX.4.2">
+      <fixr:code id="263001" name="Snapshot" value="0" sort="1" added="FIX.4.2" updated="FIX.Latest" updatedEP="315">
         <fixr:annotation>
-          <fixr:documentation purpose="SYNOPSIS">Snapshot</fixr:documentation>
+          <fixr:documentation purpose="SYNOPSIS">Snapshot (Default)</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">SubscriptionRequestType(263) can be omitted if the field is optional and only a snapshot is required.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
       <fixr:code id="263002" name="SnapshotAndUpdates" value="1" sort="2" added="FIX.4.2">
@@ -20510,29 +20535,33 @@
         <fixr:documentation purpose="SYNOPSIS">Describes the how the price limits are expressed.</fixr:documentation>
       </fixr:annotation>
     </fixr:codeSet>
-    <fixr:codeSet id="1324" name="ListUpdateActionCodeSet" type="char" added="FIX.5.0" addedEP="52" updated="FIX.5.0SP2" updatedEP="128">
-      <fixr:code id="1324001" name="Add" value="A" sort="1" added="FIX.5.0SP2" addedEP="128">
+    <fixr:codeSet id="1324" name="ListUpdateActionCodeSet" type="char" added="FIX.5.0" addedEP="52" updated="FIX.Latest" updatedEP="315">
+      <fixr:code id="1324001" name="Add" value="A" sort="1" added="FIX.5.0SP2" addedEP="128" updated="FIX.Latest" updatedEP="315">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Add</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">List item is new and being added.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="1324002" name="Delete" value="D" sort="2" added="FIX.5.0SP2" addedEP="128">
+      <fixr:code id="1324002" name="Delete" value="D" sort="2" added="FIX.5.0SP2" addedEP="128" updated="FIX.Latest" updatedEP="315">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Delete</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">List item is obsolete and being removed.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="1324003" name="Modify" value="M" sort="3" added="FIX.5.0SP2" addedEP="128">
+      <fixr:code id="1324003" name="Modify" value="M" sort="3" added="FIX.5.0SP2" addedEP="128" updated="FIX.Latest" updatedEP="315">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Modify</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">List item is being updated.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
-      <fixr:code id="1324004" name="Snapshot" value="S" sort="4" added="FIX.5.0SP2" addedEP="128">
+      <fixr:code id="1324004" name="Snapshot" value="S" sort="4" added="FIX.5.0SP2" addedEP="128" updated="FIX.Latest" updatedEP="315">
         <fixr:annotation>
           <fixr:documentation purpose="SYNOPSIS">Snapshot</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">List item is being provided as-is or unchanged. Equivalent to omission of ListUpdateAction(1324) when the field is optional.</fixr:documentation>
         </fixr:annotation>
       </fixr:code>
       <fixr:annotation>
-        <fixr:documentation purpose="SYNOPSIS">If provided, then Instrument occurrence has explicitly changed</fixr:documentation>
+        <fixr:documentation purpose="SYNOPSIS">Action to be taken for the specified item in the list.</fixr:documentation>
       </fixr:annotation>
     </fixr:codeSet>
     <fixr:codeSet id="1347" name="ApplReqTypeCodeSet" type="int" added="FIX.5.0" addedEP="63">
@@ -34443,6 +34472,75 @@
         </fixr:annotation>
       </fixr:code>
     </fixr:codeSet>
+    <fixr:codeSet id="3152" name="ParameterSetTypeCodeSet" type="int" added="FIX.Latest" addedEP="315">
+      <fixr:code id="3152001" name="StrategyParameters" value="0" sort="0" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">Strategy Parameters</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">Strategy data parameters for an algorithm used for order handling or testing.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:code id="3152002" name="TestSuiteParameters" value="1" sort="1" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">Test Suite Parameters</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">Test system data parameters at the test suite level.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:code id="3152003" name="TestScenarioParameters" value="2" sort="2" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">Test Scenario Parameters</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">Test system data parameters at the test scenario level.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:code id="3152004" name="TestStepParameters" value="3" sort="3" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">Test Step Parameters</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">Test system data parameters at the test step level.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Type of the data parameter set.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:codeSet>
+    <fixr:codeSet id="3155" name="ParameterSetRequestStatusCodeSet" type="int" added="FIX.Latest" addedEP="315">
+      <fixr:code id="3155001" name="Received" value="0" sort="0" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">Received, not yet processed</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">Request has been received but not validated.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:code id="3155002" name="Accepted" value="1" sort="1" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">Accepted</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">Request has been received and successfully validated.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:code id="3155003" name="Rejected" value="2" sort="2" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">Rejected</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">Request has been received but is not valid. Rejection reason provided in RejectText(1328).</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Status of the ParameterSetRequest(35=ET) message being responded to.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:codeSet>
+    <fixr:codeSet id="3161" name="StrategyIndicatorCodeSet" type="int" added="FIX.Latest" addedEP="315">
+      <fixr:code id="3161001" name="OptionalStrategyDataParameter" value="0" sort="0" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">Optional strategy data parameter</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">Data parameter is part of a trade strategy and may be provided.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:code id="3161002" name="RequiredStrategyDataParameter" value="1" sort="1" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation purpose="SYNOPSIS">Required strategy data parameter</fixr:documentation>
+          <fixr:documentation purpose="ELABORATION">Data parameter is part of a trade strategy and must be one of the data parameters provided.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:code>
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Indicates whether or not a data parameter for a strategy must be provided when using the given data parameter set.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:codeSet>
   </fixr:codeSets>
   <fixr:fields>
     <fixr:field id="1" name="Account" abbrName="Acct" type="String" added="FIX.2.7">
@@ -41619,9 +41717,9 @@
         <fixr:documentation purpose="SYNOPSIS">See PutOrCall(201) for complete definition.</fixr:documentation>
       </fixr:annotation>
     </fixr:field>
-    <fixr:field id="1324" name="ListUpdateAction" abbrName="ListUpdActn" type="ListUpdateActionCodeSet" added="FIX.5.0" addedEP="52" updated="FIX.5.0SP2" updatedEP="128">
+    <fixr:field id="1324" name="ListUpdateAction" abbrName="ListUpdActn" type="ListUpdateActionCodeSet" added="FIX.5.0" addedEP="52" updated="FIX.Latest" updatedEP="315">
       <fixr:annotation>
-        <fixr:documentation purpose="SYNOPSIS">If provided, then Instrument occurrence has explicitly changed</fixr:documentation>
+        <fixr:documentation purpose="SYNOPSIS">Action to be taken for the specified item in the list.</fixr:documentation>
       </fixr:annotation>
     </fixr:field>
     <fixr:field id="1325" name="ParentMktSegmID" abbrName="ParentMktSegmID" type="String" added="FIX.5.0" addedEP="53">
@@ -51119,7 +51217,7 @@
         <fixr:documentation purpose="SYNOPSIS">Byte length of encoded (non-ASCII characters) EncodedMDEntryStatusText(3109) field.</fixr:documentation>
       </fixr:annotation>
     </fixr:field>
-    <fixr:field id="3109" name="EncodedMDEntryStatusText" abbrName="EncStatTxt" type="data" added="FIX.Latest" addedEP="300" lengthId="3108">
+    <fixr:field id="3109" name="EncodedMDEntryStatusText" abbrName="EncStatTxt" type="data" lengthId="3108" added="FIX.Latest" addedEP="300">
       <fixr:annotation>
         <fixr:documentation purpose="SYNOPSIS">Encoded (non-ASCII characters) representation of the MDEntryStatusText(3107) field in the encoded format specified via the MessageEncoding(347) field. If used, the ASCII (English) representation should also be specified in the MDEntryStatusText(3107) field. Data length controlled by field EncodedMDEntryStatusTextLen(3108).</fixr:documentation>
       </fixr:annotation>
@@ -68045,6 +68143,112 @@
     <fixr:field id="3169" name="MarginAmtCurrencyCodeSource" abbrName="CcySrc" type="CurrencyCodeSourceCodeSet" added="FIX.Latest" addedEP="314">
       <fixr:annotation>
         <fixr:documentation purpose="SYNOPSIS">Identifies class or source of the MarginAmtCcy(1646) value.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3149" name="ParameterSetRequestID" abbrName="PrmSetReqID" type="String" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Unique identifier of the ParameterSetRequest(35=ET) message.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3150" name="ParameterSetID" abbrName="PrmSetID" type="String" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Unique identifier for the data parameter set entity.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3151" name="ParameterSetName" abbrName="PrmSetName" type="String" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Display name for the data parameter set entity.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3152" name="ParameterSetType" abbrName="PrmSetTyp" type="ParameterSetTypeCodeSet" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Type of the data parameter set.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3153" name="ParameterSetValidityStartDate" abbrName="StartDt" type="LocalMktDate" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Effective date for the data parameter set.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3154" name="ParameterSetValidityEndDate" abbrName="EndDt" type="LocalMktDate" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Expiration date for the data parameter set.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3155" name="ParameterSetRequestStatus" abbrName="ReqStat" type="ParameterSetRequestStatusCodeSet" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Status of the ParameterSetRequest(35=ET) message being responded to.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3165" name="ParameterSetReportID" abbrName="RptID" type="String" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Unique identifier of the ParameterSetReport(35=EV).</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3166" name="ParameterSetDesc" abbrName="PrmSetDesc" type="String" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Description of the data parameter set.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3156" name="NoParameterValues" type="NumInGroup" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:appinfo purpose="FIXML">
+          <fixml:FIXMLencodingType notReqXML="1" />
+        </fixr:appinfo>
+        <fixr:documentation purpose="SYNOPSIS">Number of supported data parameter values.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3157" name="ParameterValue" abbrName="Val" type="String" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Supported data value, adhering to the datatype defined by ParameterType(3160).</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3170" name="ParameterValueUpdateAction" abbrName="UpdActn" type="ListUpdateActionCodeSet" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Action to be taken for the data value.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3158" name="NoParameters" type="NumInGroup" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:appinfo purpose="FIXML">
+          <fixml:FIXMLencodingType notReqXML="1" />
+        </fixr:appinfo>
+        <fixr:documentation purpose="SYNOPSIS">Number of data parameters.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3159" name="ParameterName" abbrName="Name" type="String" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Descriptive name of the data parameter.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3160" name="ParameterType" abbrName="Typ" type="StrategyParameterTypeCodeSet" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Datatype of the data parameter.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3171" name="ParameterTagID" abbrName="TagID" type="TagNum" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Identifies the FIX field the data value is to be used in.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3161" name="StrategyIndicator" abbrName="StrtInd" type="StrategyIndicatorCodeSet" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Indicates whether or not a data parameter for a strategy must be provided when using the given data parameter set.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3162" name="ParameterMinimumValue" abbrName="MinVal" type="int" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Minimum data value, adhering to a numerical datatype defined by ParameterType(3160).</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3163" name="ParameterMaximumValue" abbrName="MaxVal" type="int" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Maximum data value, adhering to a numerical datatype defined by ParameterType(3160).</fixr:documentation>
+      </fixr:annotation>
+    </fixr:field>
+    <fixr:field id="3164" name="ParameterDesc" abbrName="Desc" type="String" added="FIX.Latest" addedEP="315">
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">Description of the data parameter.</fixr:documentation>
       </fixr:annotation>
     </fixr:field>
   </fixr:fields>
@@ -89926,6 +90130,50 @@
         <fixr:documentation purpose="SYNOPSIS">This component is used to provide additional information about the position transfer.</fixr:documentation>
       </fixr:annotation>
     </fixr:group>
+    <fixr:group id="2291" name="ParameterValueGrp" abbrName="PrmVal" added="FIX.Latest" addedEP="315" category="Testing">
+      <fixr:numInGroup id="3156" added="FIX.Latest" addedEP="315" />
+      <fixr:fieldRef id="3157" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation>Required if NoParameterValues(3156) &gt; 0.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:fieldRef>
+      <fixr:fieldRef id="3170" added="FIX.Latest" addedEP="315" />
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">ParameterValueGrp is a repeating group used to provide the data values permitted for a given data parameter.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:group>
+    <fixr:group id="2292" name="ParameterGrp" abbrName="Prm" added="FIX.Latest" addedEP="315" category="Testing">
+      <fixr:numInGroup id="3158" added="FIX.Latest" addedEP="315" />
+      <fixr:fieldRef id="3159" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation>Required if NoParameters(3158) &gt; 0.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:fieldRef>
+      <fixr:fieldRef id="3164" added="FIX.Latest" addedEP="315" />
+      <fixr:fieldRef id="3160" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation>Conditionally required when ListUpdateAction(1324)=A (Add).</fixr:documentation>
+        </fixr:annotation>
+      </fixr:fieldRef>
+      <fixr:fieldRef id="3171" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation>Can be used to link parameter to a FIX field. Takes precedence over ParameterName(3159).</fixr:documentation>
+        </fixr:annotation>
+      </fixr:fieldRef>
+      <fixr:fieldRef id="3161" added="FIX.Latest" addedEP="315">
+        <fixr:annotation>
+          <fixr:documentation>Can be used to indicate mandatory presence of a strategy parameter.</fixr:documentation>
+        </fixr:annotation>
+      </fixr:fieldRef>
+      <fixr:fieldRef id="3162" added="FIX.Latest" addedEP="315" />
+      <fixr:fieldRef id="3163" added="FIX.Latest" addedEP="315" />
+      <fixr:groupRef id="2291" added="FIX.Latest" addedEP="315" />
+      <fixr:fieldRef id="1324" added="FIX.Latest" addedEP="315" />
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">ParameterGrp is a repeating group used to provide information regarding data parameters included in a data parameter set.</fixr:documentation>
+        <fixr:documentation purpose="ELABORATION">At least one of ParameterMinimumValue(3162), ParameterMaximumValue(3163) or ParameterValueGrp must be provided. Optional fields may be omitted when using ListUpdateAction(1324)=M (Modify) to indicate that these have not changed.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:group>
   </fixr:groups>
   <fixr:messages>
     <fixr:message id="1" name="Heartbeat" abbrName="Heartbeat" msgType="0" added="FIX.2.7" category="Session">
@@ -106448,6 +106696,113 @@ Conditionally required when clearing firm is responding to a CCP PositionTransfe
       </fixr:structure>
       <fixr:annotation>
         <fixr:documentation purpose="SYNOPSIS">This message may be used as a response to the TradingSessionStatus(35=h) message.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:message>
+    <fixr:message id="182" name="ParameterSetRequest" abbrName="PrmSetReq" msgType="ET" added="FIX.Latest" addedEP="315" category="Testing">
+      <fixr:structure>
+        <fixr:componentRef id="1024" presence="required" added="FIX.Latest" addedEP="315">
+          <fixr:annotation>
+            <fixr:documentation>MsgType = ET</fixr:documentation>
+          </fixr:annotation>
+        </fixr:componentRef>
+        <fixr:fieldRef id="3149" presence="required" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3150" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3151" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3152" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3153" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3154" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="263" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="58" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="354" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="355" added="FIX.Latest" addedEP="315" />
+        <fixr:componentRef id="1025" presence="required" added="FIX.Latest" addedEP="315" />
+      </fixr:structure>
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">ParameterSetRequest(35=ET) is used to request data parameter sets based on filter criteria.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:message>
+    <fixr:message id="183" name="ParameterSetRequestAck" abbrName="PrmSetReqAck" msgType="EU" added="FIX.Latest" addedEP="315" category="Testing">
+      <fixr:structure>
+        <fixr:componentRef id="1024" presence="required" added="FIX.Latest" addedEP="315">
+          <fixr:annotation>
+            <fixr:documentation>MsgType = EU</fixr:documentation>
+          </fixr:annotation>
+        </fixr:componentRef>
+        <fixr:fieldRef id="3149" presence="required" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3155" presence="required" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="1511" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="1328" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="1664" added="FIX.Latest" addedEP="315">
+          <fixr:annotation>
+            <fixr:documentation>Must be set if EncodedRejectText(1665) field is specified and must immediately precede it.</fixr:documentation>
+          </fixr:annotation>
+        </fixr:fieldRef>
+        <fixr:fieldRef id="1665" added="FIX.Latest" addedEP="315">
+          <fixr:annotation>
+            <fixr:documentation>Encoded (non-ASCII characters) representation of the RejectText(1328) field in the encoded format specified via the MessageEncoding(347) field.</fixr:documentation>
+          </fixr:annotation>
+        </fixr:fieldRef>
+        <fixr:fieldRef id="263" added="FIX.Latest" addedEP="315" />
+        <fixr:componentRef id="1025" presence="required" added="FIX.Latest" addedEP="315" />
+      </fixr:structure>
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">ParameterSetRequestAck(35=EU) is used to respond to the ParameterSetRequest(35=ET) message to acknowledge the request and provide status for the request message.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:message>
+    <fixr:message id="184" name="ParameterSetReport" abbrName="PrmSetRpt" msgType="EV" added="FIX.Latest" addedEP="315" category="Testing">
+      <fixr:structure>
+        <fixr:componentRef id="1024" presence="required" added="FIX.Latest" addedEP="315">
+          <fixr:annotation>
+            <fixr:documentation>MsgType = EV</fixr:documentation>
+          </fixr:annotation>
+        </fixr:componentRef>
+        <fixr:fieldRef id="3165" presence="required" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3149" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3150" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3151" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3166" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3152" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3153" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3154" added="FIX.Latest" addedEP="315" />
+        <fixr:groupRef id="2292" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3145" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3144" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="60" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="58" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="354" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="355" added="FIX.Latest" addedEP="315" />
+        <fixr:componentRef id="1025" presence="required" added="FIX.Latest" addedEP="315" />
+      </fixr:structure>
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">ParameterSetReport(35=EV) is used to respond to the ParameterSetRequest(35=ET) message to provide data parameter sets. It may also be sent unsolicited without an explicit request message.</fixr:documentation>
+      </fixr:annotation>
+    </fixr:message>
+    <fixr:message id="185" name="ParameterSetReportAck" abbrName="PrmSetRptAck" msgType="EW" added="FIX.Latest" addedEP="315" category="Testing">
+      <fixr:structure>
+        <fixr:componentRef id="1024" presence="required" added="FIX.Latest" addedEP="315">
+          <fixr:annotation>
+            <fixr:documentation>MsgType = EW</fixr:documentation>
+          </fixr:annotation>
+        </fixr:componentRef>
+        <fixr:fieldRef id="3165" presence="required" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3150" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3151" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="3113" presence="required" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="1328" added="FIX.Latest" addedEP="315" />
+        <fixr:fieldRef id="1664" added="FIX.Latest" addedEP="315">
+          <fixr:annotation>
+            <fixr:documentation>Must be set if EncodedRejectText(1665) field is specified and must immediately precede it.</fixr:documentation>
+          </fixr:annotation>
+        </fixr:fieldRef>
+        <fixr:fieldRef id="1665" added="FIX.Latest" addedEP="315">
+          <fixr:annotation>
+            <fixr:documentation>Encoded (non-ASCII characters) representation of the RejectText(1328) field in the encoded format specified via the MessageEncoding(347) field.</fixr:documentation>
+          </fixr:annotation>
+        </fixr:fieldRef>
+        <fixr:componentRef id="1025" presence="required" added="FIX.Latest" addedEP="315" />
+      </fixr:structure>
+      <fixr:annotation>
+        <fixr:documentation purpose="SYNOPSIS">ParameterSetReportAck(35=EW) is used to respond to the ParameterSetReport(35=EV) message to acknowledge the report and provide status for the report message.</fixr:documentation>
       </fixr:annotation>
     </fixr:message>
   </fixr:messages>
